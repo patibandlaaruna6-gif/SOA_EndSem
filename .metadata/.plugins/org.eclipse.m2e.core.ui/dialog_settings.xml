@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\gpl\backend\eurekaserver"/>
+			<item value="C:\gpl\backend\voting-service"/>
+			<item value="C:\gpl\backend\auth-service"/>
+			<item value="C:\gpl\backend\result-service"/>
+			<item value="C:\gpl\backend\election-service"/>
+			<item value="C:\gpl\backend\eureka-server"/>
+			<item value="C:\gpl\backend\api-gateway"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

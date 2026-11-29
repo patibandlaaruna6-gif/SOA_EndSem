@@ -1,0 +1,11 @@
+com\election\authservice\service\AuthService.class
+com\election\authservice\util\JwtUtil.class
+com\election\authservice\controller\AuthController.class
+com\election\authservice\config\SecurityConfig.class
+com\election\authservice\dto\RegisterRequest.class
+com\election\authservice\repository\UserRepository.class
+com\election\authservice\entity\Role.class
+com\election\authservice\AuthServiceApplication.class
+com\election\authservice\entity\User.class
+com\election\authservice\dto\AuthResponse.class
+com\election\authservice\dto\LoginRequest.class

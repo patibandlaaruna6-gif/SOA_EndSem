@@ -1,0 +1,17 @@
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\dto\AuthResponse.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\AuthServiceApplication.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\dto\UserProfileResponse.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\service\AuthService.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\config\SecurityConfig.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\dto\LoginRequest.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\dto\RejectRequest.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\dto\RegisterRequest.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\entity\Role.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\util\JwtUtil.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\controller\AdminVerificationController.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\dto\PendingVerificationResponse.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\entity\User.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\repository\UserRepository.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\config\AdminSeeder.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\entity\AccountStatus.java
+C:\gpl\backend\auth-service\src\main\java\com\election\authservice\controller\AuthController.java

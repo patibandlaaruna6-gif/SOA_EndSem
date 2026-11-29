@@ -1,0 +1,6 @@
+com\election\resultservice\repository\ResultRepository.class
+com\election\resultservice\controller\ResultController.class
+com\election\resultservice\entity\Result.class
+com\election\resultservice\dto\UpdateResultRequest.class
+com\election\resultservice\service\ResultService.class
+com\election\resultservice\ResultServiceApplication.class

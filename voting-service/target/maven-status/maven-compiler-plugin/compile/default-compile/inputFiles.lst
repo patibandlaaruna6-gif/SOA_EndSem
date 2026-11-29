@@ -1,0 +1,14 @@
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\service\VotingService.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\VotingServiceApplication.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\exception\ElectionInactiveException.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\controller\VotingController.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\entity\VoterRecord.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\dto\ElectionDTO.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\exception\DuplicateVoteException.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\config\AppConfig.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\repository\VoterRecordRepository.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\repository\BallotRepository.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\dto\CandidateDTO.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\entity\Ballot.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\dto\VoteRequest.java
+C:\gpl\backend\voting-service\src\main\java\com\election\votingservice\exception\UnapprovedVoterException.java

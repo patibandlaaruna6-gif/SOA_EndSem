@@ -1,0 +1,13 @@
+com\election\votingservice\config\AppConfig.class
+com\election\votingservice\entity\VoterRecord.class
+com\election\votingservice\service\VotingService.class
+com\election\votingservice\repository\BallotRepository.class
+com\election\votingservice\controller\VotingController.class
+com\election\votingservice\exception\DuplicateVoteException.class
+com\election\votingservice\exception\ElectionInactiveException.class
+com\election\votingservice\VotingServiceApplication.class
+com\election\votingservice\dto\VoteRequest.class
+com\election\votingservice\entity\Ballot.class
+com\election\votingservice\dto\CandidateDTO.class
+com\election\votingservice\dto\ElectionDTO.class
+com\election\votingservice\repository\VoterRecordRepository.class

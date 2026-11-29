@@ -1,0 +1,12 @@
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\config\AppConfig.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\controller\ElectionController.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\entity\Candidate.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\service\VotingApplicationService.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\entity\ApplicationStatus.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\entity\VotingApplication.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\controller\VotingApplicationController.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\repository\ElectionRepository.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\entity\Election.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\repository\VotingApplicationRepository.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\ElectionServiceApplication.java
+C:\gpl\backend\election-service\src\main\java\com\election\electionservice\service\ElectionService.java

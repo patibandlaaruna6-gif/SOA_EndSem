@@ -1,0 +1,33 @@
+spring.application.name=api-gateway
+server.port=8080
+
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
+
+spring.cloud.gateway.discovery.locator.enabled=true
+spring.cloud.gateway.discovery.locator.lower-case-service-id=true
+
+# Global CORS Configuration
+spring.cloud.gateway.globalcors.cors-configurations.[/**].allowed-origins=http://localhost:5173
+spring.cloud.gateway.globalcors.cors-configurations.[/**].allowed-methods=GET,POST,PUT,DELETE,OPTIONS
+spring.cloud.gateway.globalcors.cors-configurations.[/**].allowed-headers=*
+spring.cloud.gateway.globalcors.cors-configurations.[/**].allow-credentials=true
+
+# Gateway Routes
+spring.cloud.gateway.routes[0].id=auth-service
+spring.cloud.gateway.routes[0].uri=lb://AUTH-SERVICE
+spring.cloud.gateway.routes[0].predicates[0]=Path=/auth/**, /admin/verification/**
+
+spring.cloud.gateway.routes[1].id=election-service
+spring.cloud.gateway.routes[1].uri=lb://ELECTION-SERVICE
+spring.cloud.gateway.routes[1].predicates[0]=Path=/elections/**, /admin/elections/**, /admin/applications/**
+
+spring.cloud.gateway.routes[2].id=voting-service
+spring.cloud.gateway.routes[2].uri=lb://VOTING-SERVICE
+spring.cloud.gateway.routes[2].predicates[0]=Path=/votes/**
+
+spring.cloud.gateway.routes[3].id=result-service
+spring.cloud.gateway.routes[3].uri=lb://RESULT-SERVICE
+spring.cloud.gateway.routes[3].predicates[0]=Path=/results/**
+
+jwt.secret=${JWT_SECRET:404E635266556A586E3272357538782F413F4428472B4B6250655368566D5970}
+app.cors.allowed-origin=http://localhost:5173

@@ -1,0 +1,6 @@
+com\election\electionservice\ElectionServiceApplication.class
+com\election\electionservice\service\ElectionService.class
+com\election\electionservice\entity\Candidate.class
+com\election\electionservice\entity\Election.class
+com\election\electionservice\repository\ElectionRepository.class
+com\election\electionservice\controller\ElectionController.class
